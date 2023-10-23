@@ -1,9 +1,21 @@
-# Welcome to the WOS-ROBLOX wiki!
+# WOS-ROBLOX
+curated model files and code for the Roblox game Waste Of Space
 
-This repository contains model code and model code code for curated models for the Roblox game Waste of Space.
+To add your models or code, create a pull request.
 
-Game wiki: https://github.com/iimurpyh/pilot-lua/wiki
+# Resources
 
-Part list: https://wos.mawesome4ever.com/
+WOS pilot.lua wiki - https://github.com/iimurpyh/pilot-lua/wiki
 
-made by Erex
+WOS part list - https://wos.mawesome4ever.com/
+
+Weldfiy's signal class in pilot - https://github.com/iimurpyh/pilot-lua/wiki/Weldify's-Signal-class
+
+
+# Plugin links-
+
+Default plugin (stable version of game) - https://create.roblox.com/marketplace/asset/6724254977/MBTools
+
+Default plugin (unstable version of game) - https://create.roblox.com/marketplace/asset/8322986198/MBTools-Unstable
+
+MBEE - https://create.roblox.com/marketplace/asset/11707735968/WoS-MBTools-EDITED-EDITED //made by creare
